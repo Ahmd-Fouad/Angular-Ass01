@@ -1,0 +1,29 @@
+
+i {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  color: white;
+  font-weight: bold;
+  top: 0;
+  left: 0;
+  transition: 0.3s;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.card:hover i {
+  opacity: 0.9;
+}
+
+.model {
+  z-index: 99;
+}
+
+.model .overlay{
+  opacity: 0.6;
+}

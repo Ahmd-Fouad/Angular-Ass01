@@ -1,0 +1,30 @@
+<app-heading>contact component</app-heading>
+<div class="container">
+  <form class="mx-auto">
+    <div class="mb-3">
+      <label for="user-name">User Name</label>
+      <input (input)="show( $event )" type="text" id="user-name"
+        class="form-control border-2 border-bottom border-top-0 border-start-0 border-end-0 shadow-none fs-5 text-capitalize"
+        placeholder="User Name">
+    </div>
+    <div class="mb-3">
+      <label for="user-age">User Age</label>
+      <input (input)="show( $event )" type="text" id="user-age"
+        class="form-control border-2 border-bottom border-top-0 border-start-0 border-end-0 shadow-none fs-5 text-capitalize"
+        placeholder="User Age">
+    </div>
+    <div class="mb-3">
+      <label for="user-email">User Email</label>
+      <input (input)="show( $event )" type="text" id="user-email"
+        class="form-control border-2 border-bottom border-top-0 border-start-0 border-end-0 shadow-none fs-5 text-capitalize"
+        placeholder="User Email">
+    </div>
+    <div class="mb-3">
+      <label for="user-pas">User Password</label>
+      <input (input)="show( $event )" type="password" id="user-pas"
+        class="form-control border-2 border-bottom border-top-0 border-start-0 border-end-0 shadow-none fs-5 text-capitalize"
+        placeholder="User Password">
+    </div>
+    <button class="btn btn-outline-danger mt-4 d-block mx-auto">Send Message</button>
+  </form>
+</div>

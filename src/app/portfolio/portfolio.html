@@ -1,0 +1,55 @@
+<app-heading>portfolio component</app-heading>
+
+<div (click)="closeModel( $event )"
+  class="model position-fixed top-0 bottom-0 start-0 end-0 justify-content-center align-items-center"
+  [class]='model ? "d-flex" : "d-none"'>
+  <div class="overlay position-absolute top-0 bottom-0 start-0 end-0 bg-dark z-n1"></div>
+  <div class="container">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-lg-6 col-md-9">
+        <img [src]="src" class="w-100">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container py-4">
+  <div class="row gy-4">
+    <div class="col-lg-4 col-md-6">
+      <div (click)="showModel( $event )" class="card position-relative rounded-4 overflow-hidden">
+        <i class="fas fa-plus bg-danger"></i>
+        <img src="images/poert1.png" alt="pro1" class="w-100 d-block ">
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+      <div (click)="showModel( $event )" class="card position-relative rounded-4 overflow-hidden">
+        <i class="fas fa-plus bg-danger"></i>
+        <img src="images/port2.png" alt="pro1" class="w-100 d-block ">
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+      <div (click)="showModel( $event )" class="card position-relative rounded-4 overflow-hidden">
+        <i class="fas fa-plus bg-danger"></i>
+        <img src="images/port3.png" alt="pro1" class="w-100 d-block ">
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+      <div (click)="showModel( $event )" class="card position-relative rounded-4 overflow-hidden">
+        <i class="fas fa-plus bg-danger"></i>
+        <img src="images/poert1.png" alt="pro1" class="w-100 d-block ">
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+      <div (click)="showModel( $event )" class="card position-relative rounded-4 overflow-hidden">
+        <i class="fas fa-plus bg-danger"></i>
+        <img src="images/port2.png" alt="pro1" class="w-100 d-block ">
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+      <div (click)="showModel( $event )" class="card position-relative rounded-4 overflow-hidden">
+        <i class="fas fa-plus bg-danger"></i>
+        <img src="images/port3.png" alt="pro1" class="w-100 d-block ">
+      </div>
+    </div>
+  </div>
+</div>
